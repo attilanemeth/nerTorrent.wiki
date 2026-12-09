@@ -34,7 +34,7 @@ The `nt` command-line client is in `nt_<version>_windows_x64.zip`.
 The repository has the desktop app (`nertorrent`) and the daemon with the `nt` CLI (`ntd`).
 
 ```sh
-sudo curl -fsSL https://attilanemeth.github.io/nerTorrent/apt/nertorrent-archive-keyring.gpg \
+sudo curl -fsSL https://nertorrent.com/apt/nertorrent-archive-keyring.gpg \
   -o /usr/share/keyrings/nertorrent-archive-keyring.gpg
 gpg --show-keys --with-fingerprint /usr/share/keyrings/nertorrent-archive-keyring.gpg
 ```
@@ -43,7 +43,7 @@ Compare the printed fingerprint with the one in the release notes. Then create `
 
 ```
 Types: deb
-URIs: https://attilanemeth.github.io/nerTorrent/apt
+URIs: https://nertorrent.com/apt
 Suites: stable
 Components: main
 Signed-By: /usr/share/keyrings/nertorrent-archive-keyring.gpg
