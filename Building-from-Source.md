@@ -36,7 +36,7 @@ cargo tauri dev                            # run without bundling
 cargo tauri build --config '{"bundle":{"createUpdaterArtifacts":false}}'
 ```
 
-Bundles: `.app` and `.dmg` on macOS, `.deb`, `.rpm` and AppImage on Linux, `.msi` and NSIS installer on Windows. For macOS universal builds there is `scripts/build-macos-release.sh`; see the [README](https://github.com/attilanemeth/nerTorrent#macos-release-builds).
+Bundles: `.app` and `.dmg` on macOS, `.deb`, `.rpm` and AppImage on Linux, `.msi` and NSIS installer on Windows. For macOS universal builds run `scripts/build-macos-release.sh` (`--help` lists the options).
 
 ## Embedding the engine
 

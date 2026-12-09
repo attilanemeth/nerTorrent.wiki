@@ -7,6 +7,9 @@
 | `nt info <torrent>` | Print what a `.torrent` file or magnet link contains. |
 | `nt download <torrent>` | Download a `.torrent` file or magnet link. |
 | `nt create <path>` | Create a `.torrent` from a file or folder. |
+| `nt verify <torrent> -o DIR` | Check the files in `DIR` against a `.torrent` and report how many pieces are good. |
+
+The global option `--workers N` sets the engine's worker threads (default: a quarter of the cores, 4 to 16).
 
 ## Download
 
@@ -27,6 +30,7 @@ Useful options:
 - `--ip-filter FILE`: IP blocklist (eMule .dat, PeerGuardian or CIDR lines).
 - `--no-dht`, `--no-lsd`, `--no-trackers`, `--no-webseed`, `--no-portmap`: turn off a peer source or port mapping.
 - `--peer ADDR`: connect to a specific peer (repeatable).
+- `--save-torrent PATH`: with a magnet link, write the fetched metadata as a `.torrent` file.
 - `--state-dir PATH` / `--no-state`: where resume data and the DHT table are kept between runs. With state kept, a stopped or killed download continues without a full recheck.
 
 ## Create

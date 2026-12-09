@@ -9,7 +9,7 @@ This page covers the desktop app. For a server or NAS see [ntd daemon](ntd-Daemo
 ## While it runs
 
 - The torrent table can be filtered by state and by label.
-- The detail pane has **General** (with a piece map), **Files**, **Peers**, **Trackers**, **Pieces** and **Speed** tabs. Speed shows live download and upload graphs with 1, 5 and 30 minute ranges.
+- The detail pane has **General** (with a piece map), **Speed**, **Files**, **Trackers** and **Peers** tabs. Speed shows live download and upload graphs with 1, 5 and 30 minute ranges.
 - You can pause, resume, recheck, move storage, reorder the queue and remove torrents, change file priorities, and add, edit or remove trackers on an existing torrent.
 - A system notification is sent when a download finishes, even with the window hidden (can be turned off in Settings).
 

@@ -38,7 +38,7 @@ Yes. On Linux and macOS you can bind torrent traffic to the VPN interface (deskt
 | 503 "Too many event streams." | At most 16 live browser connections. Close other tabs. |
 | Login works but you are logged out immediately | `secure_cookie = true` over plain HTTP. Use HTTPS or set it to `false`. |
 | "Disconnected, retrying…" behind a proxy | The proxy buffers or times out the event stream. See the proxy settings in [Remote access and web UI](Remote-Access-and-Web-UI#reverse-proxy-ntd). |
-| Connections refused while others work | The listener allows 64 connections in total and 16 per remote IP. A proxy on another host counts as one IP; run it on the same host as `ntd`. |
+| Connections refused while others work | The listener allows 64 connections in total and 16 per remote IP. 8 of the 64 stay reserved for local clients, and clients that are not logged in get at most 24 (8 per IP). A proxy on another host counts as one IP; run it on the same host as `ntd`. |
 
 ## Reporting a bug
 
