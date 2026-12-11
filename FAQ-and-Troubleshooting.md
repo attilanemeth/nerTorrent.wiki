@@ -1,7 +1,7 @@
 ## Installation
 
 **macOS says the app "can't be opened" or is damaged.**
-The app is not notarized yet. Open it once, then go to **System Settings → Privacy & Security** and click **Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/nerTorrent.app`. On macOS 15 and later right-click → Open no longer bypasses this. It repeats after a `brew upgrade`.
+From v1.0.0 the app and the DMG are signed with a Developer ID and notarized by Apple, so this should not happen. If it does, you have an older, unsigned download: get the current DMG from the Releases page, or run `brew reinstall --cask nertorrent`.
 
 **Windows shows "Windows protected your PC".**
 The installer is not code-signed yet. Click **More info**, then **Run anyway**.

@@ -10,13 +10,9 @@ brew trust attilanemeth/tap
 brew install --cask nertorrent
 ```
 
-The app is ad-hoc signed but not notarized yet, so macOS blocks the first launch. Open the app once (it is refused), then go to **System Settings → Privacy & Security**, scroll to the message about nerTorrent and click **Open Anyway**. Or clear the quarantine flag:
+Or download `nertorrent_<version>_universal.dmg` from the Releases page and drag the app to Applications.
 
-```sh
-xattr -dr com.apple.quarantine /Applications/nerTorrent.app
-```
-
-This repeats after a `brew upgrade`. The in-app updater is the normal way to update.
+From v1.0.0 the app and the DMG are signed with a Developer ID and notarized by Apple, so macOS opens the app without a Gatekeeper warning, whether you install it from the DMG or with Homebrew. The in-app updater is the normal way to update.
 
 ## Windows
 
