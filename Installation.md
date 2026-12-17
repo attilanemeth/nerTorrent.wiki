@@ -16,7 +16,9 @@ From v1.0.0 the app and the DMG are signed with a Developer ID and notarized by 
 
 ## Windows
 
-Download `nertorrent_<version>_x64-setup.exe` (or the `.msi`) from the Releases page and run it. The installer is not code-signed yet, so SmartScreen shows "Windows protected your PC" on the first run: click **More info**, then **Run anyway**. The app updates itself (Settings → check for updates).
+The easiest way is the [Microsoft Store](https://apps.microsoft.com/detail/9N95QP33VJNS): the package is signed by Microsoft and the Store keeps it up to date, so the Store version has no update check of its own.
+
+Or download `nertorrent_<version>_x64-setup.exe` (or the `.msi`) from the Releases page and run it. That installer is not code-signed yet, so SmartScreen shows "Windows protected your PC" on the first run: click **More info**, then **Run anyway**. This version updates itself (Settings → check for updates).
 
 The `nt` command-line client is in `nt_<version>_windows_x64.zip`.
 

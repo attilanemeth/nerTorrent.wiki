@@ -38,4 +38,4 @@ nerTorrent implements these [BitTorrent Enhancement Proposals](https://www.bitto
 
 - Message Stream Encryption / Protocol Encryption (MSE/PE), with plaintext fallback.
 - Port mapping: UPnP IGD, NAT-PMP and PCP.
-- Proxies: SOCKS5 (TCP and UDP) and HTTP CONNECT for peers, trackers and web seeds.
+- Proxies: SOCKS5 and HTTP CONNECT for TCP peer connections, HTTP(S) trackers and web seeds. UDP trackers, DHT and uTP are not proxied: they connect directly unless force-proxy mode is on, which turns them off.

@@ -31,6 +31,8 @@ Useful options:
 - `--no-dht`, `--no-lsd`, `--no-trackers`, `--no-webseed`, `--no-portmap`: turn off a peer source or port mapping.
 - `--peer ADDR`: connect to a specific peer (repeatable).
 - `--save-torrent PATH`: with a magnet link, write the fetched metadata as a `.torrent` file.
+- If the save folder becomes unavailable (an external drive or network share goes away), `nt download` waits and continues when it comes back.
+- Torrents with suspicious files (for example `movie.mkv.exe`) print a warning.
 - `--state-dir PATH` / `--no-state`: where resume data and the DHT table are kept between runs. With state kept, a stopped or killed download continues without a full recheck.
 
 ## Create

@@ -4,7 +4,7 @@
 
 It comes in three forms that share the same engine:
 
-- **Desktop app** (`nerTorrent`): torrent list with filters and labels, detail pane with piece map and speed graphs, add by file, magnet link or drag and drop, file selection and priorities, torrent creation, tray icon, system notifications and a built-in updater.
+- **Desktop app** (`nerTorrent`): torrent list with filters, labels and customizable columns, detail pane with piece map and speed graphs, add by file, magnet or HTTP(S) link, drag and drop or paste (many at once), file selection and folder priorities, play audio and video while downloading in an external player, torrent creation, tray icon, system notifications and a built-in updater (the Microsoft Store version is updated by the Store).
 - **`ntd` daemon**: headless, for a NAS, server or seedbox. Serves the same interface in a browser and a Transmission-compatible RPC, so Sonarr, Radarr and Transmission remote apps work with it.
 - **`nt` command-line client**: inspect, download, seed and create torrents from a terminal.
 
@@ -12,6 +12,8 @@ It comes in three forms that share the same engine:
 
 - BitTorrent v1, v2 and hybrid torrents, magnet links, DHT (IPv4 and IPv6), PEX, Local Service Discovery, uTP, web seeds.
 - Protocol encryption (MSE/PE), UPnP / NAT-PMP / PCP port mapping, SOCKS5 and HTTP proxies, IP blocklists.
+- Alternative speed limits with a weekly schedule, default download folders per label, watch folders and a separate folder for incomplete downloads.
+- Warnings about suspicious files in a torrent (for example `movie.mkv.exe`); the riskiest files are left unselected.
 - Binding torrent traffic to a VPN interface or local IP (Linux and macOS); traffic stops if the binding goes away.
 - Torrents wait safely when an external save drive disappears and recover when it returns.
 - Designed for performance: thousands of peer connections and dozens of active torrents without starving each other.
